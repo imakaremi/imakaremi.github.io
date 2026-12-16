@@ -9,6 +9,10 @@ timezone: America/Vancouver
 future: true
 permalink: /writing/:title/
 
+# Proves to Google Search Console that this site is Iman's.
+webmaster_verifications:
+  google: akQJGRaE8uZjU-lVVQfY_OVjt87AaGzfk_ZskyHdWm8
+
 # GoatCounter site code for visitor counts (no cookies). Leave empty to turn it off.
 goatcounter: imakaremi
 
