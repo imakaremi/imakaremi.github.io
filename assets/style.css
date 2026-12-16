@@ -54,3 +54,28 @@ table { display: block; overflow-x: auto; border-collapse: collapse; font: 1rem/
 th, td { padding: .4rem .9rem .4rem 0; border-bottom: 1px solid var(--line); text-align: left; }
 .highlight .k, .highlight .kn, .highlight .kd, .highlight .nt { color: var(--accent); font-weight: 600; }
 .highlight .c, .highlight .c1, .highlight .cm { color: var(--muted); font-style: italic; }
+
+/* Two-year comparison chart */
+.shift { margin: 2rem 0; font: .9375rem/1.4 var(--sans); }
+.shift figcaption { color: var(--muted); margin-bottom: .75rem; }
+.shift figcaption strong { color: var(--text); }
+.shift .key { white-space: nowrap; }
+.shift table { display: table; width: 100%; margin: 0; font: inherit; }
+.shift th, .shift td { padding: .35rem 0; border-bottom: 1px solid var(--line); font-weight: 400; }
+.shift thead th { color: var(--muted); }
+.shift td:nth-last-child(-n+2), .shift thead th:nth-last-child(-n+2) { text-align: right; width: 3.6rem; font-variant-numeric: tabular-nums; }
+.shift .plot { width: 38%; padding: 0 .9rem; }
+.shift .plot div { position: relative; height: 10px; }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; box-sizing: border-box; }
+.dot.was { background: var(--bg); border: 2px solid var(--muted); }
+.dot.now { background: var(--accent); }
+.shift .key .dot { vertical-align: -1px; margin-left: .5rem; }
+.shift .plot .dot { position: absolute; top: 0; margin-left: -5px; }
+.shift .plot .bar { position: absolute; top: 4px; height: 2px; background: var(--muted); opacity: .6; }
+@media (max-width: 34rem) {
+  .shift .plot { width: 26%; padding: 0 .6rem; }
+  .shift td:nth-last-child(-n+2), .shift thead th:nth-last-child(-n+2) { width: 3rem; }
+}
+article > table { display: table; width: 100%; }
+article > table th:nth-child(n+3), article > table td:nth-child(n+3) { text-align: right; padding-right: 0; padding-left: .9rem; font-variant-numeric: tabular-nums; }
+article > table td { vertical-align: top; }

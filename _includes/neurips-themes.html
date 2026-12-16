@@ -1,0 +1,9 @@
+<figure class="shift">
+<figcaption><strong>Main theme of agent papers at NeurIPS</strong><br>Share of each year’s agent papers, sorted by change. <span class="key"><i class="dot was"></i> 2025 <i class="dot now"></i> 2026</span></figcaption>
+<table>
+<thead><tr><th scope="col">Theme</th><th scope="col" class="plot" aria-hidden="true"></th><th scope="col">2025</th><th scope="col">2026</th></tr></thead>
+<tbody>
+{% for r in site.data.neurips_agent_themes %}{% if r.s25 < r.s26 %}{% assign lo = r.s25 %}{% assign hi = r.s26 %}{% else %}{% assign lo = r.s26 %}{% assign hi = r.s25 %}{% endif %}<tr title="{{ r.theme }}: {{ r.n25 }} papers in 2025, {{ r.n26 }} in 2026"><th scope="row">{{ r.theme }}</th><td class="plot" aria-hidden="true"><div><i class="bar" style="left:{{ lo | times: 6.0 }}%;width:{{ hi | minus: lo | times: 6.0 }}%"></i><i class="dot was" style="left:{{ r.s25 | times: 6.0 }}%"></i><i class="dot now" style="left:{{ r.s26 | times: 6.0 }}%"></i></div></td><td>{{ r.s25 }}%</td><td>{{ r.s26 }}%</td></tr>
+{% endfor %}</tbody>
+</table>
+</figure>

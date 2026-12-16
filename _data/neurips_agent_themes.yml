@@ -1,0 +1,17 @@
+# Main theme of LLM-agent papers at NeurIPS. Shares are of each year's agent papers (216 in 2025, 855 in 2026), all tracks. Sorted by change.
+- { theme: "Memory and context", n25: 4, n26: 58, s25: 1.9, s26: 6.8 }
+- { theme: "Reliability and evaluation methods", n25: 4, n26: 54, s25: 1.9, s26: 6.3 }
+- { theme: "Self-improvement and harness design", n25: 7, n26: 48, s25: 3.2, s26: 5.6 }
+- { theme: "RL and training methods", n25: 10, n26: 57, s25: 4.6, s26: 6.7 }
+- { theme: "Safety and security", n25: 26, n26: 119, s25: 12.0, s26: 13.9 }
+- { theme: "Planning and tool use", n25: 5, n26: 33, s25: 2.3, s26: 3.9 }
+- { theme: "Coding and software", n25: 15, n26: 71, s25: 6.9, s26: 8.3 }
+- { theme: "Science, math and AI research", n25: 13, n26: 61, s25: 6.0, s26: 7.1 }
+- { theme: "Search and deep research", n25: 7, n26: 30, s25: 3.2, s26: 3.5 }
+- { theme: "Health, finance and other domains", n25: 16, n26: 65, s25: 7.4, s26: 7.6 }
+- { theme: "Other", n25: 10, n26: 36, s25: 4.6, s26: 4.2 }
+- { theme: "Cost and serving", n25: 10, n26: 23, s25: 4.6, s26: 2.7 }
+- { theme: "Human-agent and social simulation", n25: 11, n26: 26, s25: 5.1, s26: 3.0 }
+- { theme: "Multi-agent LLM systems", n25: 23, n26: 57, s25: 10.6, s26: 6.7 }
+- { theme: "Web and computer use", n25: 21, n26: 38, s25: 9.7, s26: 4.4 }
+- { theme: "Embodied, games and video", n25: 34, n26: 79, s25: 15.7, s26: 9.2 }
