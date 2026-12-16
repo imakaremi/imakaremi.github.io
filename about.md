@@ -13,6 +13,6 @@ At **MacroHealth**, I was Director of Data Science and built a 10-person data an
 
 At **Splunk**, I was a founding member of the machine learning team and worked with many Fortune 100 companies on their data, machine learning and AI problems. I started as a data scientist and went on to be Principal Product Manager for the Machine Learning Toolkit. I joined through Metafor Software, where I worked on time-series anomaly detection.
 
-I have a PhD in Electrical Engineering, focused on machine learning, from the University of Windsor.
+I have a PhD in Electrical Engineering, focused on machine learning. I’ve [published](/publications/) on image analysis, face recognition and industrial process control, at international conferences and in journals including IEEE Transactions on Image Processing, Pattern Recognition and the Journal of Process Control.
 
 The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/imakaremi).
