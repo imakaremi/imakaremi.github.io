@@ -1,0 +1,28 @@
+title: Iman Makaremi
+description: Writing on building AI systems.
+url: https://imakaremi.github.io
+baseurl: ""
+lang: en
+timezone: America/Vancouver
+permalink: /writing/:title/
+
+author:
+  name: Iman Makaremi
+
+social:
+  name: Iman Makaremi
+  links:
+    - https://www.linkedin.com/in/imakaremi
+    - https://github.com/imakaremi
+
+# These three plugins are supported by GitHub Pages' built-in Jekyll build.
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

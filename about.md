@@ -1,0 +1,18 @@
+---
+layout: page
+title: About
+permalink: /about/
+description: Iman Makaremi is a hands-on AI systems builder based in British Columbia, Canada.
+---
+
+I’m a hands-on AI systems builder based in British Columbia, Canada. I’ve worked in machine learning for 20+ years, from research to production.
+
+At **Catio**, as Cofounding Head of AI, I architected and shipped a production multi-agent system over a knowledge graph of each customer’s cloud and software architecture. I also built and open-sourced [GraphQA](https://github.com/catio-tech/graphqa), an agent that answers questions about graphs by calling graph algorithms.
+
+At **MacroHealth**, I was Director of Data Science and built a 10-person data and AI organization from zero.
+
+At **Splunk**, I was a data scientist and then Principal Product Manager for the Machine Learning Toolkit. I joined through Metafor Software, where I worked on time-series anomaly detection.
+
+I have a PhD in Electrical Engineering, focused on machine learning, from the University of Windsor.
+
+The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/imakaremi).

@@ -1,0 +1,30 @@
+---
+layout: default
+---
+<section class="intro">
+  <h1>I build agentic AI systems and take them to production.</h1>
+  <p>I’ve worked in machine learning for 20+ years, from research to production. I was Cofounding Head of AI at Catio. Earlier, I worked on Splunk’s Machine Learning Toolkit as a data scientist and then as its product manager.</p>
+  <p><a href="{{ '/about/' | relative_url }}">More about me</a></p>
+</section>
+
+<section id="writing">
+  <h2>Writing</h2>
+  {% if site.posts.size > 0 %}
+  <ul class="list">
+    {% for post in site.posts %}
+    <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time></li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p>The first post is on its way.</p>
+  {% endif %}
+</section>
+
+<section>
+  <h2>Work</h2>
+  <ul class="list">
+    <li><a href="{{ '/patents/' | relative_url }}">Patents</a> <span>US patents from my work at Splunk</span></li>
+    <li><a href="{{ '/publications/' | relative_url }}">Publications</a> <span>Papers and PhD dissertation</span></li>
+    <li><a href="{{ '/open-source/' | relative_url }}">Open source</a> <span>GraphQA, an agent for asking graphs questions</span></li>
+  </ul>
+</section>

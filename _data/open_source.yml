@@ -1,0 +1,5 @@
+- title: GraphQA
+  url: https://github.com/catio-tech/graphqa
+  description: An agent that answers plain-language questions about a graph by choosing and running graph algorithms. Built at Catio on NetworkX and LangChain.
+  details: Python, Apache 2.0, 2025
+  article: https://www.catio.tech/blog/introducing-graphqa-an-agent-for-asking-graphs-questions

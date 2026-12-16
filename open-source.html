@@ -1,0 +1,15 @@
+---
+layout: page
+title: Open source
+permalink: /open-source/
+description: Open-source projects by Iman Makaremi.
+---
+<ul class="list">
+  {% for p in site.data.open_source %}
+  <li>
+    <a href="{{ p.url }}">{{ p.title }}</a>
+    <p>{{ p.description }}{% if p.article %} <a href="{{ p.article }}">Read the introduction</a>.{% endif %}</p>
+    <span>{{ p.details }}</span>
+  </li>
+  {% endfor %}
+</ul>

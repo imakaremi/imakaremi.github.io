@@ -1,0 +1,12 @@
+---
+layout: page
+title: Patents
+permalink: /patents/
+description: US patents that name Iman Makaremi as an inventor.
+---
+<p>US patents from my work at Splunk on machine learning tools, forecasting, alerting and outlier detection.</p>
+<ul class="list">
+  {% for p in site.data.patents %}
+  <li><a href="{{ p.url }}">{{ p.title }}</a> <span>{{ p.number }}, granted {{ p.granted | date: "%b %Y" }}</span></li>
+  {% endfor %}
+</ul>

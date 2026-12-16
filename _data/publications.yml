@@ -1,0 +1,72 @@
+# Newest first. `kind: Dissertation` is listed separately on the page.
+- title: Generalized ordinary moment based blur invariant descriptors for face recognition with degraded images
+  authors: Iman Makaremi, Majid Ahmadi
+  venue: International Conference on Pattern Recognition (ICPR)
+  year: 2012
+  url: https://dblp.org/rec/conf/icpr/MakaremiA12
+- title: Image processing technique for segmenting microstructural porosity of laser-welded thermoplastics
+  authors: Karl Leboeuf, Iman Makaremi, Roberto Muscedere, Majid Ahmadi
+  venue: IEEE International Conference on Electronics, Circuits, and Systems (ICECS)
+  year: 2011
+  url: https://doi.org/10.1109/icecs.2011.6122385
+- title: Wavelet-Domain Blur Invariants for Image Analysis
+  authors: Iman Makaremi, Majid Ahmadi
+  venue: IEEE Transactions on Image Processing
+  year: 2011
+  url: https://doi.org/10.1109/tip.2011.2168415
+- title: Wavelet Domain Blur Invariants for 1D Discrete Signals
+  authors: Iman Makaremi, Karl Leboeuf, Majid Ahmadi
+  venue: International Conference on Image Analysis and Recognition (ICIAR)
+  year: 2011
+  url: https://doi.org/10.1007/978-3-642-21593-3_8
+- title: "Blur invariants: A novel representation in the wavelet domain"
+  authors: Iman Makaremi, Majid Ahmadi
+  venue: Pattern Recognition
+  year: 2010
+  url: https://doi.org/10.1016/j.patcog.2010.07.020
+- title: A Mutual Information Based Face Recognition Method
+  authors: Iman Makaremi, Majid Ahmadi
+  venue: International Conference on Neural Information Processing (ICONIP)
+  year: 2009
+  url: https://doi.org/10.1007/978-3-642-10677-4_80
+- title: A robust wavelet based feature extraction method for face recognition
+  authors: Iman Makaremi, Majid Ahmadi
+  venue: IEEE International Conference on Systems, Man and Cybernetics
+  year: 2009
+  url: https://doi.org/10.1109/icsmc.2009.5346252
+- title: Abnormal condition detection in a cement rotary kiln with system identification methods
+  authors: Iman Makaremi, Alireza Fatehi, Babak Nadjar Araabi, Morteza Azizi, Ahmad Cheloeian
+  venue: Journal of Process Control
+  year: 2009
+  url: https://doi.org/10.1016/j.jprocont.2009.07.013
+- title: An Efficient Wavelet Based Feature Extraction Method for Face Recognition
+  authors: Iman Makaremi, Majid Ahmadi
+  venue: International Symposium on Neural Networks (ISNN)
+  year: 2009
+  url: https://doi.org/10.1007/978-3-642-01513-7_36
+- title: Pseudo-Zernike Moment Invariants for Recognition of Faces Using Different Classifiers in FERET Database
+  authors: A. Nabatchian, Iman Makaremi, E. Abdel-Raheem, Majid Ahmadi
+  venue: International Conference on Convergence and Hybrid Information Technology (ICCIT)
+  year: 2008
+  url: https://doi.org/10.1109/iccit.2008.132
+- title: Identification and Abnormal Condition Detection of a Cement Rotary Kiln
+  authors: Iman Makaremi, Alireza Fatehi, Babak Nadjar Araabi, Morteza Azizi, Ahmad Cheloeian
+  venue: IFAC Proceedings Volumes
+  year: 2008
+  url: https://doi.org/10.3182/20080706-5-kr-1001.01224
+- title: "Lipschitz Numbers: A Medium for Delay Estimation"
+  authors: Iman Makaremi, Alireza Fatehi, Babak Nadjar Araabi
+  venue: IFAC Proceedings Volumes
+  year: 2008
+  url: https://doi.org/10.3182/20080706-5-kr-1001.01262
+- title: "Control of a distillation column: A decentralized approach"
+  authors: Iman Makaremi, Batool Labibi
+  venue: IEEE International Conference on Control Applications
+  year: 2006
+  url: https://doi.org/10.1109/cacsd-cca-isic.2006.4776732
+- title: Face Recognition with Degraded Images
+  kind: Dissertation
+  authors: Iman Makaremi
+  venue: PhD dissertation, University of Windsor
+  year: 2012
+  url: https://hdl.handle.net/20.500.14776/5014

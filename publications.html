@@ -1,0 +1,20 @@
+---
+layout: page
+title: Publications
+permalink: /publications/
+description: Papers by Iman Makaremi on image analysis, face recognition and system identification.
+---
+{% assign papers = site.data.publications | where_exp: "p", "p.kind != 'Dissertation'" %}
+{% assign theses = site.data.publications | where: "kind", "Dissertation" %}
+<p>Papers on image analysis, face recognition and industrial process control.</p>
+<ul class="list">
+  {% for p in papers %}
+  <li><a href="{{ p.url }}">{{ p.title }}</a> <span>{{ p.authors }}<br>{{ p.venue }}, {{ p.year }}</span></li>
+  {% endfor %}
+</ul>
+<h2>Dissertation</h2>
+<ul class="list">
+  {% for p in theses %}
+  <li><a href="{{ p.url }}">{{ p.title }}</a> <span>{{ p.venue }}, {{ p.year }}</span></li>
+  {% endfor %}
+</ul>
