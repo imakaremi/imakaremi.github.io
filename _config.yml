@@ -4,6 +4,9 @@ url: https://imakaremi.github.io
 baseurl: ""
 lang: en
 timezone: America/Vancouver
+# Publish posts as soon as they're pushed. GitHub's clock can be an hour behind,
+# which would otherwise skip a post dated today.
+future: true
 permalink: /writing/:title/
 
 author:
