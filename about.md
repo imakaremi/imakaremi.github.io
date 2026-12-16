@@ -7,7 +7,7 @@ description: Iman Makaremi is a hands-on AI systems builder based in British Col
 
 I’m a hands-on AI systems builder based in British Columbia, Canada. I’ve worked in AI and machine learning for 20+ years, from face recognition research to agents in production.
 
-At **Catio**, as Cofounding Head of AI, I architected and shipped a production multi-agent system over a knowledge graph of each customer’s cloud and software architecture. I also built and open-sourced [GraphQA](https://github.com/catio-tech/graphqa), an agent that answers questions about graphs by calling graph algorithms.
+At **Catio**, as Cofounding Head of AI, I set the AI vision and roadmap and worked directly with early customers and investors. I architected and shipped a production multi-agent system over a knowledge graph of each customer’s cloud and software architecture. I also built and open-sourced [GraphQA](https://github.com/catio-tech/graphqa), an agent that answers questions about graphs by calling graph algorithms.
 
 At **MacroHealth**, I was Director of Data Science and built a 10-person data and AI organization from zero.
 

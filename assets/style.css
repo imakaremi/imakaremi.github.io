@@ -1,7 +1,21 @@
+/* Source Serif 4, served from this site. License: assets/fonts/OFL.txt */
+@font-face {
+  font-family: "Source Serif 4"; font-style: normal; font-weight: 200 900; font-display: swap;
+  src: url("fonts/source-serif-4-latin-wght-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Source Serif 4"; font-style: italic; font-weight: 200 900; font-display: swap;
+  src: url("fonts/source-serif-4-latin-wght-italic.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Source Serif 4"; font-style: normal; font-weight: 200 900; font-display: swap;
+  src: url("fonts/source-serif-4-greek-wght-normal.woff2") format("woff2"); unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+
 :root {
   --bg: #fbfcfb; --text: #1c2422; --muted: #5b6763; --line: #d9e0dd;
   --accent: #14594f; --code: #eef2f0;
-  --serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  --serif: "Source Serif 4", Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
   --sans: system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
@@ -13,7 +27,7 @@ html { -webkit-text-size-adjust: 100%; }
 body {
   max-width: 42rem; margin: 0 auto; padding: 0 1.25rem;
   background: var(--bg); color: var(--text);
-  font: 1.125rem/1.65 var(--serif); overflow-wrap: break-word;
+  font: 350 1.125rem/1.65 var(--serif); overflow-wrap: break-word;
 }
 a { color: var(--accent); text-underline-offset: .18em; text-decoration-thickness: 1px; }
 a:hover { text-decoration-thickness: 2px; }
@@ -29,6 +43,7 @@ header.site a:hover, header.site [aria-current] { color: var(--accent); text-dec
 .name { font-weight: 650; }
 footer.site { margin-top: 5rem; padding: 1.5rem 0 3rem; border-top: 1px solid var(--line); }
 
+h1, h2, h3, strong { font-weight: 600; }
 h1, h2, h3 { line-height: 1.2; text-wrap: balance; }
 h1 { font-size: clamp(1.9rem, 6vw, 2.5rem); letter-spacing: -.015em; margin: 0 0 1.25rem; }
 h2 { font-size: 1.4rem; margin: 3rem 0 .75rem; }
@@ -37,7 +52,10 @@ p, ul, ol, blockquote, pre, table { margin: 0 0 1.25rem; }
 .meta, .list time, .list span { color: var(--muted); font: .9375rem/1.5 var(--sans); }
 header.post { margin-bottom: 2.5rem; }
 header.post h1 { margin-bottom: .5rem; }
-.back { margin-top: 3rem; font-family: var(--sans); font-size: 1rem; }
+.bio { margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); font: 1rem/1.55 var(--sans); }
+.bio p { margin: 0 0 .5rem; }
+.bio a { margin-right: 1.25rem; }
+.back { margin-top: 2rem; font: 1rem/1.65 var(--sans); }
 
 .list { list-style: none; padding: 0; }
 .list li { padding: .7rem 0; border-top: 1px solid var(--line); }
@@ -73,8 +91,9 @@ th, td { padding: .4rem .9rem .4rem 0; border-bottom: 1px solid var(--line); tex
 .shift .plot .dot { position: absolute; top: 0; margin-left: -5px; }
 .shift .plot .bar { position: absolute; top: 4px; height: 2px; background: var(--muted); opacity: .6; }
 @media (max-width: 34rem) {
-  .shift .plot { width: 26%; padding: 0 .6rem; }
-  .shift td:nth-last-child(-n+2), .shift thead th:nth-last-child(-n+2) { width: 3rem; }
+  header.site nav { gap: 1.1rem; }
+  .shift .plot { width: 22%; padding: 0 .6rem; }
+  .shift td:nth-last-child(-n+2), .shift thead th:nth-last-child(-n+2) { width: 3.5rem; }
 }
 article > table { display: table; width: 100%; }
 article > table th:nth-child(n+3), article > table td:nth-child(n+3) { text-align: right; padding-right: 0; padding-left: .9rem; font-variant-numeric: tabular-nums; }
