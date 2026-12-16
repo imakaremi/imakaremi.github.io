@@ -9,6 +9,9 @@ timezone: America/Vancouver
 future: true
 permalink: /writing/:title/
 
+# GoatCounter site code for visitor counts (no cookies). Leave empty to turn it off.
+goatcounter: imakaremi
+
 author:
   name: Iman Makaremi
 
